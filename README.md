@@ -77,7 +77,7 @@ But perhaps the more important question is who? Who really bears the cost of all
 ---
 
 ### Professional History
-Writer, curator, editor, and arts organiser with experience across African Artists' Foundation, LagosPhoto Festival, Lianna Foundation, Cassava Republic Press, and independent arts and culture projects in Lagos and Ibadan (Nigeria).
+Artist, researcher, arts organiser (and trained business analyst) with experience at African Artists’ Foundation, Lianna Foundation, LagosPhoto Festival, and in independent projects in Ibadan and Lagos.
 
 As a curatorial staff in various capacities over the past few years, I have worked closely with artists, writers, and filmmakers across exhibitions and gallery programming, film screenings, workshops, open studios, artist talks, and so on.
 
