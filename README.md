@@ -94,7 +94,7 @@ sharon@2001collective.com
 
 ---
 
-#### [📄 Download my curatorial resume](./Resume%20-%20Iretomiwa%20Sharon%20Omodeinde%20(Art_Culture%20Projects).pdf)
+#### [📄 Download my art/culture projects resume](./Resume%20-%20Iretomiwa%20Sharon%20Omodeinde%20(Art_Culture%20Projects).pdf)
 
 <!--
 **osangangan/osangangan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
