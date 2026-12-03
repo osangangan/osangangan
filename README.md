@@ -63,7 +63,7 @@ In this world of warriors and financiers, everyone is a potential target, a pote
 
 But perhaps the more important question is who? Who really bears the cost of all of this excess?
 
-* **[A Safe Passage](https://www.youtube.com/@DreamingNewWorlds)**
+* **[A Safe Passage](https://www.instagram.com/2k1co)**
   * Project on free mobility on the African continent and indigenous writing practices, funded by Goethe-Institut as part of the Dreaming New Worlds program (2026)
 * **[Audio Broadcast Project](https://audio.com/osangangan)**
   * Episodic audio archive, soundscapes, and spoken-word recitations (2025-Present)
@@ -89,6 +89,7 @@ I am currently undergoing BSW Social Work training at the University of Ibadan.
 
 ### Contact
 osangangan@gmail.com
+sharon@2001collective.com
 
 ---
 
