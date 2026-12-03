@@ -1,5 +1,5 @@
 ## Iretomiwa Sharon Omodeinde
-writer, artist, researcher, founder of 2001 Collective.
+artist, researcher, founder of 2001 Collective.
 
 ---
 
