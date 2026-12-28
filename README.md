@@ -89,17 +89,25 @@ I am currently undergoing BSW Social Work training at the University of Ibadan.
 
 ### Contact
 Emails:
+
 osangangan@gmail.com
+
 info@2001collective.com
+
 sharon@2001collective.com
 
 Websites:
+
 https://2001collective.com/
+
 https://sipublics.com
 
 Socials:
+
 https://www.linkedin.com/in/iretomiwa-o/
+
 https://www.instagram.com/2k1co
+
 https://www.instagram.com/_selfwind
 
 ---
